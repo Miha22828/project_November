@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="foodtuck.css" />
+    <script src="./project.js" defer></script>
+  </head>
+  <body>
+    <div class="container">
+      <header class="header">
+        <div class="conteiner_header">
+          <div>
+            <h1>
+              <span class="white_text">Food</span
+              ><span class="orange_text">tuck</span>
+            </h1>
+          </div>
+          <div class="header_kategory">
+            <a class="inter kategory" href="http://127.0.0.1:5500/index.html"
+              >Home</a
+            >
+            <a class="inter kategory" href="#">Menu</a>
+            <a class="inter kategory" href="#">Blog</a>
+            <a class="inter kategory" href="#">Pages</a>
+            <a class="inter kategory" href="#">About</a>
+            <a class="inter kategory" href="#">Shop</a>
+            <a class="inter kategory" href="#">Сontact</a>
+          </div>
+          <div class="img_header">
+            <img src="glass.png" alt="glass" />
+            <img src="User.png" alt="User" />
+            <img src="Tote.png" alt="Tote" />
+          </div>
+        </div>
+      </header>
+      <div class="text_shop">
+        <h1 class="white_text text_header">Our Shop</h1>
+        <h4>
+          <span class="inter">Home ></span>
+          <span class="inter text_inter">Shop</span>
+        </h4>
+      </div>
+    </div>
+    <section class="catalog">
+      <div class="container_catalog">
+        <div class="text_sort">
+          <div class="container_text">
+            <p class="inter" style="color: black">Sort By:</p>
+          </div>
+          <select name="Newest" class="select" id="Select">
+            <option value=""></option>
+            <option value="A-Z">A-Z</option>
+            <option value="Z-A">Z-A</option>
+           
+          </select>
+        </div>
+        <div class="text_sort">
+          <div>
+            <p class="inter" style="color: black">Show:</p>
+          </div>
+          <select name="Newest" class="select">
+            <option value="drink">drink</option>
+            <option value="burger">burger</option>
+            <option value="pizza">pizza</option>
+            <option value="salat">salat</option>
+          </select>
+        </div>
+      </div>
+      <div class="container_catalog_menu">
+        <div class="container_cards card_SEO">
+          <div class="container_menu_card">
+            <div class="card_img" id="fresh_lime">
+              <img src="./fresh_lime.png" alt="fresh_lime" />
+            </div>
+            <h4 id="SEO_text" class="text_inter" style="color: black">
+              Fresh Lime
+            </h4>
+            <div class="container_text_p">
+              <p id="sale_SEO">$38.00</p>
+            </div>
+          </div>
+          <div class="container_menu_card">
+            <div class="card_img" id="chocolate_maffin">
+              <img src="./chocolate_maffin.png" alt="chocolate_maffin" />
+            </div>
+            <h4 id="SEO_text" class="text_inter" style="color: black">
+              Chocolate Muffin
+            </h4>
+            <div class="container_text_p">
+              <p id="sale_SEO">$28.00</p>
+            </div>
+          </div>
+          <div class="container_menu_card">
+            <div class="card_img" id="burger">
+              <img src="burger.png" alt="burger" />
+            </div>
+            <h4 id="SEO_text" class="text_inter" style="color: black">
+              Burger
+            </h4>
+            <div class="container_text_p">
+              <p id="sale_SEO">$21.00</p>
+            </div>
+          </div>
+          <div class="container_menu_card">
+            <div class="card_img" id="country_burger">
+              <img src="country_burger.png" alt="country_burger" />
+            </div>
+            <h4 id="SEO_text" class="text_inter" style="color: black">
+              Country Burger
+            </h4>
+            <div class="container_text_p">
+              <p id="sale_SEO">$45.00</p>
+            </div>
+          </div>
+          <div class="container_menu_card">
+            <div class="card_img" id="drink">
+              <img src="drink.png" alt="drink" />
+            </div>
+            <h4 id="SEO_text" class="text_inter" style="color: black">Drink</h4>
+            <div class="container_text_p">
+              <p id="sale_SEO">$23.00</p>
+            </div>
+          </div>
+          <div class="container_menu_card">
+            <div class="card_img" id="pizza">
+              <img src="pizza.png" alt="pizza" />
+            </div>
+            <h4 id="SEO_text" class="text_inter" style="color: black">Pizza</h4>
+            <div class="container_text_p">
+              <p id="sale_SEO">$43.00</p>
+            </div>
+          </div>
+          <div class="container_menu_card">
+            <div class="card_img" id="cheese_Butter">
+              <img src="cheese_Butter.png" alt="cheese_Butter" />
+            </div>
+            <h4 id="SEO_text" class="text_inter" style="color: black">
+              Cheese Butter
+            </h4>
+            <div class="container_text_p">
+              <p id="sale_SEO">$10.00</p>
+            </div>
+          </div>
+          <div class="container_menu_card">
+            <div class="card_img" id="sandwiches">
+              <img src="sandwiches.png" alt="sandwiches" />
+            </div>
+            <h4 id="SEO_text" class="text_inter" style="color: black">
+              Sandwiches
+            </h4>
+            <div class="container_text_p">
+              <p id="sale_SEO">$25.00</p>
+            </div>
+          </div>
+          <div class="container_menu_card">
+            <div class="card_img" id="chicken_chup">
+              <img src="chiken_chup.png" alt="chicken_chup" />
+            </div>
+            <h4 id="SEO_text" class="text_inter" style="color: black">
+              Chicken Chup
+            </h4>
+            <div class="container_text_p">
+              <p id="sale_SEO">$12.00</p>
+            </div>
+          </div>
+          <div class="container_menu_card">
+            <div class="card_img" id="country_burger">
+              <img src="country_burger.png" alt="country_burger" />
+            </div>
+            <h4 id="SEO_text" class="text_inter" style="color: black">
+              Country Burger
+            </h4>
+            <div class="container_text_p">
+              <p id="sale_SEO">$45.00</p>
+            </div>
+          </div>
+          <div class="container_menu_card">
+            <div class="card_img" id="drix">
+              <img src="drink.png" alt="drink" />
+            </div>
+            <h4 id="SEO_text" class="text_inter" style="color: black">Drink</h4>
+            <div class="container_text_p">
+              <p id="sale_SEO">$23.00</p>
+            </div>
+          </div>
+          <div class="container_menu_card">
+            <div class="card_img" id="pizza">
+              <img src="pizza.png" alt="pizza" />
+            </div>
+            <h4 id="SEO_text" class="text_inter" style="color: black">Pizza</h4>
+            <div class="container_text_p">
+              <p id="sale_SEO">$43.00</p>
+            </div>
+          </div>
+          <div class="container_menu_card">
+            <div class="card_img" id="cheese_Butter">
+              <img src="cheese_Butter.png" alt="cheese_Butter" />
+            </div>
+            <h4 id="SEO_text" class="text_inter" style="color: black">
+              Cheese Butter
+            </h4>
+            <div class="container_text_p">
+              <p id="sale_SEO">$10.00</p>
+            </div>
+          </div>
+          <div class="container_menu_card">
+            <div class="card_img" id="sandwiches">
+              <img src="sandwiches.png" alt="sandwiches" />
+            </div>
+            <h4 id="SEO_text" class="text_inter" style="color: black">
+              Sandwiches
+            </h4>
+            <div class="container_text_p">
+              <p id="sale_SEO">$25.00</p>
+            </div>
+          </div>
+          <div class="container_menu_card">
+            <div class="card_img" id="chiken_chup">
+              <img src="chiken_chup.png" alt="chiken_chup" />
+            </div>
+            <h4 id="SEO_text" class="text_inter" style="color: black">
+              Chicken Chup
+            </h4>
+            <div class="container_text_p">
+              <p id="sale_SEO">$12.00</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="container_catalog_text">
+          <div class="container_search">
+            <input type="text" placeholder="Search Product" id="SEO" />
+            <button class="search_button SEO_button" type="submit">
+              <img src="./MagnifyingGlass (1).png" alt="glass" />
+            </button>
+          </div>
+          <div class="container_category">
+            <h3>Category</h3>
+            <div class="container_category_a">
+              <div class="container_food_category">
+                <div class="container_select">
+                  <form class="form_select">
+                    <label>
+                      <input
+                        type="checkbox"
+                        name="categories"
+                        value="Sandwiches"
+                        id="checkbox"
+                      />
+                      Sandwiches
+                    </label>
+                    <label>
+                      <input type="checkbox" name="categories" value="Burger" id="checkbox"/>
+                      Burger
+                    </label>
+                    <label>
+                      <input
+                        type="checkbox"
+                        name="categories"
+                        value="Chiken Chup"
+                        id="checkbox"
+                      />
+                      Chiken Chup
+                    </label>
+                    <label>
+                      <input type="checkbox" name="categories" value="Drink" id="checkbox"/>
+                      Drink
+                    </label>
+                    <label>
+                      <input type="checkbox" name="categories" value="Pizza" id="checkbox"/>
+                      Pizza
+                    </label>
+                    <label>
+                      <input type="checkbox" name="categories" value="Thi" id="checkbox"/>
+                      Thi
+                    </label>
+                    <label>
+                      <input
+                        type="checkbox"
+                        name="categories"
+                        value="Non Veg"
+                        id="checkbox"
+                      />
+                      Non Veg
+                    </label>
+                    <label>
+                      <input
+                        type="checkbox"
+                        name="categories"
+                        value="Uncategorized"
+                      />
+                      Uncategorized
+                    </label>
+                  </form>
+                </div>
+              </div>
+            </div>
+            <div class="reklama">
+              <div class="container_text_reklama">
+                <div>
+                  <h3 class="Helvetica" style="color: white">Perfect Taste</h3>
+                  <h2 class="Heletica" style="color: white">
+                    Classic Restaurant
+                  </h2>
+                  <p class="Inter" style="color: #ff9f0d">45.00$</p>
+                </div>
+                <div class="ssilka">
+                  <a href="#" class="inter">Shop Now</a>
+                  <img src="ArrowCircleRight.png" alt="ArrowCircleRight" />
+                </div>
+              </div>
+            </div>
+            <div class="container_price">
+              <h3 class="Helvetica">Filter By Price</h3>
+              <input
+                id="search_SEO"
+                placeholder="From $0 to $8000"
+                max="8000"
+                type="number"
+              />
+            </div>
+            <div class="conatiner_latest_product">
+              <h3 class="Helvetica" style="color: black">Latest Product</h3>
+              <div class="container_latest_product_cards">
+                <div class="container_product_cards">
+                  <div>
+                    <img src="desert.png" alt="desert" />
+                  </div>
+                  <div class="conatainer_title_card">
+                    <p class="inter" style="color: black">Pizza</p>
+                    <img src="star.png" alt="star" />
+                    <p class="inter" style="color: black">$35.00</p>
+                  </div>
+                </div>
+                <div class="container_product_cards">
+                  <div>
+                    <img src="desert.png" alt="desert" />
+                  </div>
+                  <div class="conatainer_title_card">
+                    <p class="inter" style="color: black">Cupchake</p>
+                    <img src="star.png" alt="star" />
+                    <p class="inter" style="color: black">$35.00</p>
+                  </div>
+                </div>
+                <div class="container_product_cards">
+                  <div>
+                    <img src="desert.png" alt="desert" />
+                  </div>
+                  <div class="conatainer_title_card">
+                    <p class="inter" style="color: black">Cookie</p>
+                    <img src="star.png" alt="star" />
+                    <p class="inter" style="color: black">$35.00</p>
+                  </div>
+                </div>
+                <div class="container_product_cards">
+                  <div class="foto_product_card">
+                    <img src="desert.png" alt="desert" />
+                  </div>
+                  <div class="conatainer_title_card">
+                    <p class="inter" style="color: black">Burger</p>
+                    <img src="star.png" alt="star" />
+                    <p class="inter" style="color: black">$35.00</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="text_category">
+              <div>
+                <h3 class="Helvetica" style="color: black">Product Tags</h3>
+              </div>
+              <div class="container_product-tags">
+                <a class="inter" href="#">Services</a>
+                <a class="inter" href="#">Our Menu</a>
+                <a class="inter" href="#">Pizza</a>
+                <a class="inter" href="#">Cupcake</a>
+                <a class="inter" href="#">Burger</a>
+                <a class="inter" href="#">Cookies</a>
+                <a class="inter" href="#">Our Shop</a>
+                <a class="inter" class="span" href="#">Tandoori Chicken</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <footer>
+      <div class="Supports">
+        <div class="container_support">
+          <div class="support_title">
+            <div class="support_text">
+              <h1>
+                <span class="orange_text text_support">St</span
+                ><span class="white_text text_support"
+                  >ill You Need Our Support ?</span
+                >
+              </h1>
+              <p class="inter">
+                Don’t wait make a smart & logical quote here. Its pretty easy.
+              </p>
+            </div>
+            <div class="input_email">
+              <input
+                type="email"
+                placeholder="Enter Your Email"
+                class="email"
+              />
+              <button class="button_email" type="submit">Subscribe Now</button>
+            </div>
+          </div>
+          <div class="line_support"></div>
+        </div>
+        <div class="section_support1">
+          <div class="section_support2">
+            <h3 class="client_text">About Us</h3>
+            <p class="inter text_footer">
+              orporate clients and leisure travelers has been relying on
+              Groundlink for dependab safe, and professional chauffeured car
+              service in major cities across World.
+            </p>
+            <div class="img_support">
+              <img src="../Watch.png" alt="watch" />
+              <div class="container_text_support">
+                <p class="inter">Opening Houres</p>
+                <p class="inter">Mon - Sat(8.00 - 6.00)</p>
+                <p class="inter">Sunday - Closed</p>
+              </div>
+            </div>
+          </div>
+          <div class="section_support">
+            <h3 class="client_text">Useful Links</h3>
+            <a class="inter" href="#">About</a>
+            <a class="inter" href="#">News</a>
+            <a class="inter" href="#">Partners</a>
+            <a class="inter" href="#">Team</a>
+            <a class="inter" href="#">Menu</a>
+            <a class="inter" href="#">Contact</a>
+          </div>
+          <div class="section_support">
+            <h3 class="client_text">Help?</h3>
+            <a class="inter" href="#">FAQ</a>
+            <a class="inter" href="#">Term & conditions</a>
+            <a class="inter" href="#">Reporting</a>
+            <a class="inter" href="#">Documentation</a>
+            <a class="inter" href="#">Support Policy</a>
+            <a class="inter" href="#">Privacy</a>
+          </div>
+          <div class="section_support2">
+            <h3 class="client_text">Recent Post</h3>
+            <div class="section_img_support">
+              <img src="../foto_section_support.png" alt="foto_food" />
+              <div>
+                <p class="inter">20 Feb 2022</p>
+                <p class="inter">Keep Your Business</p>
+              </div>
+            </div>
+            <div class="section_img_support">
+              <img src="../foto_support2.png" alt="food_foto" />
+              <div>
+                <p class="inter">20 Feb 2022</p>
+                <p class="inter">Keep Your Business</p>
+              </div>
+            </div>
+            <div class="section_img_support">
+              <img src="../foto_support3.png" alt="food_foto" />
+              <div>
+                <p class="inter">20 Feb 2022</p>
+                <p class="inter">Keep Your Business</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="footer">
+        <div class="center_footer">
+          <div>
+            <p class="inter">
+              Copyright © 2022 by Ayeman. All Rights Reserved.
+            </p>
+          </div>
+          <div class="footer_contact">
+            <div class="container_contac">
+              <a href="#">
+                <img src="../Face.png" alt="facebook" />
+              </a>
+            </div>
+            <div class="container_contac">
+              <a href="#">
+                <img src="../twit.png" alt="twitter" />
+              </a>
+            </div>
+            <div class="container_contac">
+              <a href="#">
+                <img src="../ins.png" alt="instagram" />
+              </a>
+            </div>
+            <div class="container_contac">
+              <a href="#">
+                <img src="../youtube.png" alt="youtube" />
+              </a>
+            </div>
+            <div class="container_contac">
+              <a href="#">
+                <img src="../pin.png" alt="pinterest" />
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
